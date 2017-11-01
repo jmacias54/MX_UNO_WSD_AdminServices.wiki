@@ -1,7 +1,7 @@
 
 
 
----- get_categories ----
+   ---- get_categories ----
 
 obtener el listado de las categorias por seccion 
 
