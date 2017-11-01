@@ -9,7 +9,10 @@ get_categories
 
 GET : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_categories/{idSeccion}
 
+
 response : 
+
+
 ```json
 [
 {
