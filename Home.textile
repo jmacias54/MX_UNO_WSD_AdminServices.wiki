@@ -14,11 +14,10 @@ response :
 
 
 ```json
-[
-{
-id:"",
-description:""
-
-}
+[  
+   {  
+      id:"",
+      description:""
+   }
 ]
 ```
