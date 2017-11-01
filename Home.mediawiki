@@ -7,6 +7,9 @@ Catalogos (/catalogs)
 
 get_categories 
 
+
+Request :
+
 GET : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_categories/{idSeccion}
 
 
