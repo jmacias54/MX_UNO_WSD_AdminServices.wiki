@@ -5,7 +5,7 @@ obtener el listado del catalogo de Tags
 
 Request :
 
-GET : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_tags
+POST : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_tags
 
 
 response : 
@@ -25,7 +25,7 @@ obtener el listado del catalogo de secciones
 
 Request :
 
-GET : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_section
+POST : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_section
 
 
 response : 
@@ -64,7 +64,7 @@ obtener el listado del catalogo de usuarios
 
 Request :
 
-GET : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_users
+POST : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_users
 
 
 response : 
@@ -89,7 +89,7 @@ obtener el listado de las categorias sin ningun filtro o parametro
 
 Request :
 
-GET : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_categories/
+POST : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_categories/
 
 
 response : 
@@ -116,7 +116,7 @@ obtener el listado de las categorias por seccion
 
 Request :
 
-GET : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_categories/{idSeccion}
+POST : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_categories/{idSeccion}
 
 http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_categories/estados
 
@@ -143,7 +143,7 @@ obtener el listado de get_video_pcode
 
 Request :
 
-GET : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_video_pcode
+POST : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_video_pcode
 
 
 response : 
