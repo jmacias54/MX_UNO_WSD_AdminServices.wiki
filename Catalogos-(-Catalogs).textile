@@ -1,5 +1,30 @@
 
+[get_categories]
 
+obtener el listado de las categorias sin ningun filtro o parametro
+
+
+Request :
+
+GET : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_categories/
+
+
+response : 
+
+
+```json
+[
+    {
+        "fcIdCategoria": "aguascalientes",
+        "fcDescripcion": "Aguascalientes",
+        "fcFriendlyUrl": "aguascalientes",
+        "fcRutaDfp": "/UnoTV/noticias/estados/",
+        "fiEstatus": 1,
+        "fiRegistros": null,
+        "fcIdSeccion": "estados"
+    }
+]
+```
 
 [get_categories]
 
@@ -10,16 +35,19 @@ Request :
 
 GET : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_categories/{idSeccion}
 
+http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_categories/estados
+
 
 response : 
 
 
 ```json
-[  
-   {  
-      id:"",
-      description:""
-   }
+[
+    {
+        "id": "aguascalientes",
+        "description": "Aguascalientes",
+        "friendlyUrl": "aguascalientes"
+    }
 ]
 ```
 
