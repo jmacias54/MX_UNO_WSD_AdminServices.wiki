@@ -1,3 +1,23 @@
+[get_tags]
+
+obtener el listado del catalogo de Tags
+
+
+Request :
+
+GET : http://localhost:8080/MX_UNO_WSD_AdminServices/rest/catalogs/get_tags
+
+
+response : 
+
+
+```json
+[
+   
+]
+```
+
+
 [get_section]
 
 obtener el listado del catalogo de secciones
