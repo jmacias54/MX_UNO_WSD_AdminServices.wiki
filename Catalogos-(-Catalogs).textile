@@ -12,9 +12,46 @@ response :
 
 
 ```json
-[
-   
-]
+{
+    "lista": [
+        {
+            "id": "autoclics",
+            "description": "Autoclics"
+        },
+        {
+            "id": "curioso",
+            "description": "Curioso"
+        },
+        {
+            "id": "dress-code",
+            "description": "Dress Code"
+        },
+        {
+            "id": "espectaculos",
+            "description": "Espectáculos"
+        },
+        {
+            "id": "farandula",
+            "description": "Farándula"
+        },
+        {
+            "id": "foto",
+            "description": "Foto"
+        },
+        {
+            "id": "top-5",
+            "description": "Top 5"
+        },
+        {
+            "id": "trucos-para-ti",
+            "description": "Trucos Para Ti"
+        },
+        {
+            "id": "vida-zen",
+            "description": "Vida Zen"
+        }
+    ]
+}
 ```
 
 
